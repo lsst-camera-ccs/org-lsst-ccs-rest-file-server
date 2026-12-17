@@ -115,7 +115,7 @@ public class RestFileSystemProvider extends FileSystemProvider {
             if (result == null) {
                 result = new RestFileSystem(RestFileSystemProvider.this, uri, env);
                 cache.put(restURI, result);
-                //See https://jira.slac.stanford.edu/browse/LSSTCCS-2796 ; also LSSTCCS-2836
+                //See https://slac-int.atlassian.net/browse/LSSTCCS-2796 ; also LSSTCCS-2836
                 try {
                     ExtendableURLStreamHandlerFactory.add(new CCSCustomStreamHandlerFactory());
                 } catch (IllegalStateException e) {
